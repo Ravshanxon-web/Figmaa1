@@ -1,0 +1,23 @@
+.skills {
+  padding: 60px 10%;
+  text-align: center;
+}
+
+.skills h2 {
+  font-size: 32px;
+  margin-bottom: 30px;
+}
+
+.skills-list {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.skills-list div {
+  padding: 15px 30px;
+  background-color: #f0f0f0;
+  border-radius: 8px;
+  font-size: 18px;
+}
