@@ -1,0 +1,35 @@
+
+.footer {
+  padding: 40px 10%;
+  background-color: #222;
+  color: white;
+  text-align: center;
+}
+
+.footer h3 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin: 25px 0;
+  flex-wrap: wrap;
+}
+
+.footer-links a {
+  color: white;
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  color: #aaa;
+}
+
+.copyright {
+  color: #aaa;
+  font-size: 14px;
+  margin-top: 20px;
+}
